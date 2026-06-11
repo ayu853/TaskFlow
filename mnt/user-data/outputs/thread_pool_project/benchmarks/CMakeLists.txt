@@ -1,0 +1,2 @@
+add_executable(bench_main bench_main.cpp)
+target_link_libraries(bench_main PRIVATE thread_pool_lib)
